@@ -1,0 +1,11 @@
+amount,time_of_day,day_of_week,merchant_category,transaction_frequency,distance_from_home,card_present,is_weekend,is_night,amount_log,transaction_id,timestamp
+45.50,14.5,3,restaurant,5,8.2,1,0,0,3.82,TXN_TEST_001,2024-11-01 14:30:00
+2800.00,2.5,5,online,18,95.0,0,1,1,7.94,TXN_TEST_002,2024-11-02 02:30:00
+67.25,12.0,1,grocery,3,5.5,1,0,0,4.21,TXN_TEST_003,2024-11-03 12:00:00
+150.00,16.0,2,gas,4,12.0,1,0,0,5.01,TXN_TEST_004,2024-11-04 16:00:00
+3500.00,3.0,6,jewelry,20,88.0,0,1,1,8.16,TXN_TEST_005,2024-11-05 03:00:00
+32.00,10.5,4,restaurant,2,3.5,1,0,0,3.49,TXN_TEST_006,2024-11-06 10:30:00
+1200.00,23.5,0,electronics,15,75.0,0,0,1,7.09,TXN_TEST_007,2024-11-07 23:30:00
+89.99,13.0,3,retail,6,9.0,1,0,0,4.51,TXN_TEST_008,2024-11-08 13:00:00
+25.50,8.0,2,grocery,3,4.0,1,0,0,3.27,TXN_TEST_009,2024-11-09 08:00:00
+4500.00,1.5,5,online,25,99.0,0,1,1,8.41,TXN_TEST_010,2024-11-10 01:30:00

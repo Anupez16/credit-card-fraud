@@ -1,0 +1,2 @@
+amount,time_of_day,day_of_week,merchant_category,transaction_frequency,distance_from_home,card_present,is_weekend,is_night,amount_log,transaction_id,timestamp
+5000.00,3.0,6,online,30,100.0,0,1,1,8.52,SUSPICIOUS_TXN_001,2024-11-22 03:00:00
